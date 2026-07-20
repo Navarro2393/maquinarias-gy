@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalle del Producto | Maquinarias G&Y</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <meta name="description"
+content="Venta de maquinaria agrícola, construcción, jardinería, bombas de agua y equipos industriales.">
+
+<meta name="keywords"
+content="maquinaria, agricultura, construcción, jardinería, bombas de agua">
+
+<meta name="author"
+content="Maquinarias G&Y">
+
+<meta name="theme-color"
+content="#0B2545">
+<meta name="robots"
+content="index,follow">
+<meta property="og:title"
+content="Maquinarias G&Y">
+
+<meta property="og:description"
+content="Venta de maquinaria agrícola, construcción, jardinería y agroindustria.">
+
+<meta property="og:image"
+content="img/favicon.png">
+
+<meta property="og:type"
+content="website">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link
+rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<!--========================
+        BREADCRUMB
+=========================-->
+
+<section class="breadcrumb-producto">
+
+    <div class="container">
+
+        <a href="index.html">Inicio</a>
+
+        <i class="fa-solid fa-angle-right"></i>
+
+        <a href="productos.html">Productos</a>
+
+        <i class="fa-solid fa-angle-right"></i>
+
+        <span id="breadcrumbNombre">
+
+            Producto
+
+        </span>
+
+    </div>
+
+</section>
+
+<!--========================
+        DETALLE
+=========================-->
+
+<section class="detalle-producto">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Imagen -->
+
+            <div class="col-lg-6">
+
+               <div class="galeria-producto">
+
+    <div class="imagen-principal">
+
+        <img
+        id="imagenPrincipal"
+        src=""
+        alt="">
+
+    </div>
+
+    <div class="miniaturas">
+
+        <img
+        id="mini1"
+        class="miniatura activa"
+        src=""
+        alt="">
+
+        <img
+        id="mini2"
+        class="miniatura"
+        src=""
+        alt="">
+
+        <img
+        id="mini3"
+        class="miniatura"
+        src=""
+        alt="">
+
+    </div>
+
+</div>
+
+            </div>
+
+            <!-- Información -->
+
+            <div class="col-lg-6">
+
+                <span
+                id="categoriaProducto"
+                class="categoria-badge">
+
+                </span>
+
+                <h1 id="nombreProducto"></h1>
+
+                <p id="descripcionProducto"></p>
+
+                <!--========================
+                        VENTAJAS
+                =========================-->
+
+                <div class="ventajas-producto">
+
+                    <div class="ventaja">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <span>Garantía Oficial</span>
+
+                    </div>
+
+                    <div class="ventaja">
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        <span>Envíos a Todo el Perú</span>
+
+                    </div>
+
+                    <div class="ventaja">
+
+                        <i class="fa-solid fa-headset"></i>
+
+                        <span>Asesoría Personalizada</span>
+
+                    </div>
+
+                    <div class="ventaja">
+
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                        <span>Repuestos Disponibles</span>
+
+                    </div>
+
+                </div>
+
+                <!--========================
+                    FICHA TÉCNICA
+                =========================-->
+
+                <div class="ficha-tecnica">
+
+                    <h3>
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                        Ficha Técnica
+
+                    </h3>
+
+                    <div class="fila-ficha">
+
+                        <span>Marca</span>
+
+                        <strong id="marcaProducto"></strong>
+
+                    </div>
+
+                    <div class="fila-ficha">
+
+                        <span>Garantía</span>
+
+                        <strong id="garantiaProducto"></strong>
+
+                    </div>
+
+                    <div class="fila-ficha">
+
+                        <span>Stock</span>
+
+                        <strong id="stockProducto"></strong>
+
+                    </div>
+
+                    <div class="fila-ficha">
+
+                        <span>Categoría</span>
+
+                        <strong id="categoriaFicha"></strong>
+
+                    </div>
+
+                </div>
+
+                <!--========================
+                    BOTÓN COTIZAR
+                =========================-->
+
+                <a
+                id="btnCotizar"
+                class="btn-cotizar-grande"
+                target="_blank">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    Solicitar Cotización
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--========================
+        PRODUCTOS RELACIONADOS
+=========================-->
+
+<section class="productos-relacionados">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>
+
+                MÁS PRODUCTOS
+
+            </span>
+
+            <h2>
+
+                También podría interesarte
+
+            </h2>
+
+        </div>
+
+        <div class="row g-4" id="relacionados">
+
+        </div>
+
+    </div>
+
+</section>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+
+    duration:900,
+
+    once:true,
+
+    easing:"ease-out-cubic"
+
+});
+
+</script>
+<script src="js/config.js"></script>
+
+<script src="js/data.js"></script>
+
+<script src="js/producto.js"></script>
+
+</body>
+
+</html>

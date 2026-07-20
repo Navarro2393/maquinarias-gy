@@ -1,0 +1,427 @@
+/*==================================================
+
+            RESPONSIVE
+
+==================================================*/
+
+/*========================================
+            LAPTOP
+=========================================*/
+
+@media (max-width:1200px){
+
+}
+
+/*========================================
+            TABLET
+=========================================*/
+
+@media (max-width:992px){
+    .hero-catalogo{
+
+    height:420px;
+
+    text-align:center;
+
+}
+
+.hero-catalogo h1{
+
+    font-size:48px;
+
+}
+
+.hero-catalogo p{
+
+    font-size:18px;
+
+}
+
+.catalog-search{
+
+    margin:auto;
+
+    margin-top:35px;
+
+}
+    .navbar{
+
+    padding:18px 0;
+
+}
+
+.navbar-collapse{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    margin-top:15px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+.nav-link{
+
+    color:#0F172A;
+
+    margin:15px 0;
+
+}
+
+.btn-whatsapp-nav{
+
+    width:100%;
+
+    text-align:center;
+
+}
+.hero{
+
+    min-height:90vh;
+
+    text-align:center;
+
+}
+
+.hero-content{
+
+    max-width:100%;
+
+    margin:auto;
+
+    padding-top:120px;
+
+}
+
+.hero h1{
+
+    font-size:52px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+    margin:auto;
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+}
+
+/*========================================
+            MÓVIL
+=========================================*/
+
+@media (max-width:768px){.category-card{
+
+    padding:30px;
+
+}
+
+.category-card h4{
+
+    font-size:22px;
+
+}
+
+.category-card p{
+
+    font-size:15px;
+
+}
+.hero{
+
+    min-height:90vh;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+    line-height:1.2;
+
+}
+
+.hero p{
+
+    font-size:17px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.hero-buttons a{
+
+    width:100%;
+
+    text-align:center;
+
+}
+.navbar{
+
+    padding:18px 0;
+
+}
+
+.navbar-brand{
+
+    font-size:24px;
+
+}
+
+.navbar-collapse{
+
+    background:white;
+
+    margin-top:15px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+.nav-link{
+
+    color:#0F172A !important;
+
+    margin:15px 0;
+
+    text-align:center;
+
+}
+
+.btn-whatsapp-nav{
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
+}
+
+/*========================================
+        MÓVILES PEQUEÑOS
+=========================================*/
+
+@media (max-width:576px){.card-producto img{
+
+    height:220px;
+
+}
+
+.card-body-producto{
+
+    padding:20px;
+
+}
+
+.botones-producto{
+
+    flex-direction:column;
+
+}
+
+.btn-ver,
+.btn-cotizar{
+
+    width:100%;
+
+}.hero-catalogo{
+
+    height:380px;
+
+}
+
+.hero-catalogo h1{
+
+    font-size:34px;
+
+}
+
+.hero-catalogo p{
+
+    font-size:16px;
+
+}
+
+.catalog-search input{
+
+    padding:15px 20px 15px 50px;
+
+}.hero{
+
+    min-height:85vh;
+
+}
+
+.hero h1{
+
+    font-size:38px;
+
+}
+
+.hero p{
+
+    font-size:16px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+}
+
+.hero-buttons a{
+
+    width:100%;
+
+}
+/*=========================================
+        MÓVILES PEQUEÑOS
+=========================================*/
+
+@media (max-width:576px){
+
+    /* NAVBAR */
+
+    .navbar{
+        padding:15px 0;
+    }
+
+    .navbar-brand{
+        font-size:24px;
+    }
+
+    .navbar-collapse{
+        background:#0B2545;
+        padding:20px;
+        border-radius:15px;
+        margin-top:15px;
+    }
+
+    .nav-link{
+        margin-left:0;
+        padding:12px 0;
+        text-align:center;
+    }
+
+    .btn-whatsapp-nav{
+        width:100%;
+        text-align:center;
+        margin-top:15px;
+        display:block;
+    }
+
+    /* HERO */
+
+    .hero,
+    .hero-catalogo{
+        min-height:85vh;
+        text-align:center;
+    }
+
+    .hero h1,
+    .hero-catalogo h1{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+    .hero p,
+    .hero-catalogo p{
+        font-size:16px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .btn-primary-custom,
+    .btn-whatsapp{
+        width:100%;
+        text-align:center;
+    }
+
+    /* TITULOS */
+
+    .section-title h2{
+        font-size:32px;
+    }
+
+    .section-title p{
+        font-size:15px;
+    }
+
+    /* TARJETAS */
+
+    .card-producto,
+    .why-card,
+    .about-card,
+    .category-card{
+        margin-bottom:25px;
+    }
+
+    .card-producto img{
+        height:220px;
+    }
+
+    /* BUSCADOR */
+
+    .catalog-search input{
+        font-size:15px;
+        padding:15px 18px 15px 50px;
+    }
+
+    /* DETALLE PRODUCTO */
+
+    #nombreProducto{
+        font-size:30px;
+    }
+
+    .producto-info{
+        flex-direction:column;
+    }
+
+    /* FOOTER */
+
+    .footer{
+        text-align:center;
+    }
+
+    /* BOTONES FLOTANTES */
+
+    .whatsapp-float{
+        width:58px;
+        height:58px;
+        right:15px;
+        bottom:15px;
+    }
+
+    #btnTop{
+        right:15px;
+        bottom:85px;
+    }
+
+}
+}
