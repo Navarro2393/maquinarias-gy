@@ -59,6 +59,12 @@ const PRODUCTOS = [
 
         imagen: "img/productos/cortacesped.jpg",
 
+        galeria:[
+        "img/productos/cortacesped.jpg",
+        "img/productos/cortacesped.jpg",
+        "img/productos/cortacesped.jpg"
+    ],
+
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -78,6 +84,12 @@ const PRODUCTOS = [
         descripcion: "Equipo de alta potencia para limpieza de hojas y residuos.",
 
         imagen: "img/productos/sopladora.jpg",
+
+        galeria:[
+        "img/productos/sopladora.jpg",
+        "img/productos/sopladora.jpg",
+        "img/productos/sopladora.jpg"
+    ],
 
         marca: "G&Y",
 
@@ -99,6 +111,11 @@ const PRODUCTOS = [
 
         imagen: "img/productos/motoguadana.jpg",
 
+        galeria:[
+        "img/productos/motoguadana.jpg",
+        "img/productos/motoguadana.jpg",
+        "img/productos/motoguadana.jpg"
+    ],
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -123,6 +140,12 @@ const PRODUCTOS = [
 
         imagen: "img/productos/motocultor.jpg",
 
+        galeria:[
+        "img/productos/motocultor.jpg",
+        "img/productos/motocultor.jpg",
+        "img/productos/motocultor.jpg"
+    ],
+
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -142,6 +165,12 @@ const PRODUCTOS = [
         descripcion: "Ideal para perforaciones agrícolas y forestales.",
 
         imagen: "img/productos/ahoyadora.jpg",
+
+        galeria:[
+        "img/productos/ahoyadora.jpg",
+        "img/productos/ahoyadora.jpg",
+        "img/productos/ahoyadora.jpg"
+    ],
 
         marca: "G&Y",
 
@@ -167,6 +196,11 @@ const PRODUCTOS = [
 
         imagen: "img/productos/trituradora.jpg",
 
+        galeria:[
+        "img/productos/trituradora.jpg",
+        "img/productos/trituradora.jpg",
+        "img/productos/trituradora.jpg"
+    ],
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -186,6 +220,12 @@ const PRODUCTOS = [
         descripcion: "Molino de alto rendimiento para alimentación animal.",
 
         imagen: "img/productos/molino.jpg",
+
+        galeria:[
+        "img/productos/molino.jpg",
+        "img/productos/molino.jpg",
+        "img/productos/molino.jpg"
+    ],
 
         marca: "G&Y",
 
@@ -211,6 +251,12 @@ const PRODUCTOS = [
 
         imagen: "img/productos/cabezal.jpg",
 
+        galeria:[
+        "img/productos/cabezal.jpg",
+        "img/productos/cabezal.jpg",
+        "img/productos/cabezal.jpg"
+    ],
+
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -230,6 +276,12 @@ const PRODUCTOS = [
         descripcion: "Mangueras resistentes para equipos de pulverización.",
 
         imagen: "img/productos/manguera.jpg",
+
+        galeria:[
+        "img/productos/manguera.jpg",
+        "img/productos/manguera.jpg",
+        "img/productos/manguera.jpg"
+    ],
 
         marca: "G&Y",
 
@@ -255,6 +307,12 @@ const PRODUCTOS = [
 
         imagen: "img/productos/motobomba.jpg",
 
+        galeria:[
+        "img/productos/motobomba.jpg",
+        "img/productos/motobomba.jpg",
+        "img/productos/motobomba.jpg"
+    ],
+
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -275,6 +333,12 @@ const PRODUCTOS = [
 
         imagen: "img/productos/bombaagua.jpg",
 
+        galeria:[
+        "img/productos/bombaagua.jpg",
+        "img/productos/bombaagua.jpg",
+        "img/productos/bombaagua.jpg"
+    ],
+
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -294,6 +358,12 @@ const PRODUCTOS = [
         descripcion: "Mantiene una presión constante en sistemas hidráulicos.",
 
         imagen: "img/productos/tanque.jpg",
+
+        galeria:[
+        "img/productos/tanque.jpg",
+        "img/productos/tanque.jpg",
+        "img/productos/tanque.jpg"
+    ],
 
         marca: "G&Y",
 
@@ -319,6 +389,12 @@ const PRODUCTOS = [
 
         imagen: "img/productos/generador.jpg",
 
+        galeria:[
+        "img/productos/generador.jpg",
+        "img/productos/generador.jpg",
+        "img/productos/generador.jpg"
+    ],
+
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -338,6 +414,12 @@ const PRODUCTOS = [
         descripcion: "Compactación eficiente para proyectos de construcción.",
 
         imagen: "img/productos/rodillo.jpg",
+
+        galeria:[
+        "img/productos/rodillo.jpg",
+        "img/productos/rodillo.jpg",
+        "img/productos/rodillo.jpg"
+    ],
 
         marca: "G&Y",
 
@@ -359,6 +441,12 @@ const PRODUCTOS = [
 
         imagen: "img/productos/motor.jpg",
 
+        galeria:[
+        "img/productos/motor.jpg",
+        "img/productos/motor.jpg",
+        "img/productos/motor.jpg"
+    ],
+
         marca: "G&Y",
 
         garantia: "12 meses",
@@ -372,6 +460,11 @@ const PRODUCTOS = [
     categoria:"Construcción",
     descripcion:"Generador inverter a gasolina ideal para obras, hogares, comercios y equipos electrónicos que requieren una energía estable y eficiente.",
     imagen:"img/productos/generador-inverter.jpg",
+     galeria:[
+        "img/productos/generador-inverter.jpg",
+        "img/productos/generador-inverter.jpg",
+        "img/productos/generador-inverter.jpg"
+    ],
     marca:"G&Y",
     garantia: "12 meses",
     stock:"Disponible",

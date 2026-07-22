@@ -83,7 +83,53 @@ breadcrumb.textContent = producto.nombre;
 
 imagen.src = producto.imagen;
 imagen.alt = producto.nombre;
+/*========================================
 
+        GALERÍA DE IMÁGENES
+
+=========================================*/
+
+const contenedorMiniaturas = document.getElementById("miniaturas");
+
+if(contenedorMiniaturas){
+
+    const imagenes = producto.galeria || [producto.imagen];
+
+    imagenes.forEach((ruta,index)=>{
+
+        const img=document.createElement("img");
+
+        img.src=ruta;
+
+        img.alt=producto.nombre;
+
+        img.className="miniatura";
+
+        if(index===0){
+
+            img.classList.add("activa");
+
+        }
+
+        img.addEventListener("click",()=>{
+
+            imagen.src=ruta;
+
+            document.querySelectorAll(".miniatura").forEach(i=>{
+
+                i.classList.remove("activa");
+
+            });
+
+            img.classList.add("activa");
+
+        });
+
+        contenedorMiniaturas.appendChild(img);
+
+    });
+
+}
 categoria.textContent = producto.categoria;
 
 categoriaFicha.textContent = producto.categoria;

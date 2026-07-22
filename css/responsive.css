@@ -425,3 +425,67 @@
 
 }
 }
+
+@media(max-width:768px){
+
+    .imagen-principal{
+
+        height:320px;
+
+    }
+
+    .miniatura{
+
+        width:70px;
+        height:70px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .miniatura{
+
+        width:60px;
+        height:60px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .imagen-principal{
+
+        height:320px;
+
+    }
+
+    .miniatura{
+
+        width:65px;
+
+        height:65px;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .imagen-principal{
+
+        height:260px;
+
+    }
+
+    .miniatura{
+
+        width:55px;
+
+        height:55px;
+
+    }
+
+}
