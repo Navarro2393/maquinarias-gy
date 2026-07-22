@@ -1,3 +1,40 @@
+
+/*====================================================
+
+        PLANTILLA PARA AGREGAR PRODUCTOS
+
+1. Copia este bloque.
+2. Pégalo antes del cierre del arreglo ( ]; ).
+3. Cambia los datos.
+4. Guarda.
+5. Listo.
+
+=====================================================*/
+
+/*
+
+{
+    id:0,
+    nombre:"",
+    categoria:"",
+    descripcion:"",
+    imagen:"img/productos/",
+    marca:"",
+    stock:"Disponible",
+
+    especificaciones:{
+
+        motor:"",
+        potencia:"",
+        combustible:"",
+        peso:"",
+        garantia:"12 meses"
+
+    }
+
+},
+
+*/
 /*========================================
 
         BASE DE DATOS PRODUCTOS
@@ -328,6 +365,15 @@ const PRODUCTOS = [
 
         stock: "Disponible"
 
-    }
-
+    },
+{
+    id:16,
+    nombre:"Generador Inverter Gasolinero ",
+    categoria:"Construcción",
+    descripcion:"Generador inverter a gasolina ideal para obras, hogares, comercios y equipos electrónicos que requieren una energía estable y eficiente.",
+    imagen:"img/productos/generador-inverter.jpg",
+    marca:"G&Y",
+    garantia: "12 meses",
+    stock:"Disponible",
+},
 ];
