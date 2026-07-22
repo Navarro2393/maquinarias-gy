@@ -236,3 +236,42 @@ window.addEventListener("load",()=>{
     },1800);
 
 });
+/*========================================
+
+    LOADER EN CAMBIO DE PÁGINAS (NAVBAR)
+
+=========================================*/
+
+const pageLoader = document.getElementById("loader");
+
+document.querySelectorAll(".navbar .nav-link").forEach(link=>{
+
+    link.addEventListener("click",function(e){
+
+        const href = this.getAttribute("href");
+
+        // Solo páginas HTML
+        if(
+            href &&
+            href.endsWith(".html")
+        ){
+
+            e.preventDefault();
+
+            if(pageLoader){
+
+                pageLoader.style.display="flex";
+
+            }
+
+            setTimeout(()=>{
+
+                window.location.href=href;
+
+            },600);
+
+        }
+
+    });
+
+});
